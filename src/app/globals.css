@@ -6,9 +6,9 @@
   :root {
     --background: 0 0% 0%;
     --foreground: 0 0% 100%;
-    --card: 0 0% 4%;
+    --card: 0 0% 3%;
     --card-foreground: 0 0% 100%;
-    --popover: 0 0% 4%;
+    --popover: 0 0% 3%;
     --popover-foreground: 0 0% 100%;
     --primary: 34 100% 50%;
     --primary-foreground: 0 0% 0%;
@@ -45,8 +45,19 @@
 }
 
 .hub-logo {
-  @apply flex items-center font-black tracking-tighter text-2xl uppercase italic;
+  @apply flex items-center font-black tracking-tighter text-3xl uppercase italic;
 }
 .hub-logo-box {
   @apply ml-1 bg-primary text-primary-foreground px-2 py-0.5 rounded-sm;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-black;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-800 rounded-full hover:bg-zinc-700;
 }

@@ -22,18 +22,18 @@ export default function Home() {
         <Sidebar />
         <main className="flex-1 p-4 sm:p-6 overflow-x-hidden">
           {/* Category Filter */}
-          <div className="mb-8 -mx-4 px-4 sm:mx-0 sm:px-0">
+          <div className="mb-10 -mx-4 px-4 sm:mx-0 sm:px-0">
             <ScrollArea className="w-full whitespace-nowrap">
-              <div className="flex gap-3 pb-3">
+              <div className="flex gap-4 pb-4">
                 {CATEGORIES.map((cat) => (
                   <Button 
                     key={cat} 
                     onClick={() => setActiveCategory(cat)}
                     variant={activeCategory === cat ? "default" : "secondary"} 
-                    className={`rounded-sm px-6 font-black uppercase italic tracking-tighter text-xs h-9 transition-all active:scale-95 ${
+                    className={`rounded-sm px-8 font-black uppercase italic tracking-tighter text-xs h-10 transition-all active:scale-95 ${
                       activeCategory === cat 
-                        ? 'bg-primary text-primary-foreground shadow-[0_0_20px_rgba(255,165,0,0.3)]' 
-                        : 'bg-zinc-900 text-zinc-400 hover:text-white hover:bg-zinc-800'
+                        ? 'bg-primary text-primary-foreground shadow-[0_0_25px_rgba(255,153,0,0.4)] border-none' 
+                        : 'bg-zinc-900/50 text-zinc-400 hover:text-white hover:bg-zinc-800 border border-zinc-800'
                     }`}
                   >
                     {cat}
@@ -45,7 +45,7 @@ export default function Home() {
           </div>
 
           {/* Video Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-x-4 gap-y-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-x-6 gap-y-12">
             {filteredVideos.map((video) => (
               <VideoCard 
                 key={video.id}
@@ -59,6 +59,12 @@ export default function Home() {
               />
             ))}
           </div>
+
+          {filteredVideos.length === 0 && (
+            <div className="py-32 text-center">
+              <h3 className="text-2xl text-zinc-700 font-black uppercase italic tracking-widest">No Content Found in this Channel</h3>
+            </div>
+          )}
         </main>
       </div>
     </div>
