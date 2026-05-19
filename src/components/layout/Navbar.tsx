@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { Search, Video, Bell, User, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -5,7 +7,7 @@ import { Input } from "@/components/ui/input";
 
 export function Navbar() {
   return (
-    <nav className="sticky top-0 z-50 w-full bg-black border-b border-zinc-800">
+    <nav className="sticky top-0 z-50 w-full bg-black border-b border-zinc-900 shadow-[0_4px_30px_rgba(0,0,0,0.5)]">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between gap-4">
         {/* Logo */}
         <div className="flex items-center gap-4">
@@ -13,7 +15,7 @@ export function Navbar() {
             <Menu className="h-5 w-5" />
           </Button>
           <Link href="/" className="hub-logo">
-            <span>CLIP</span>
+            <span className="text-white">CLIP</span>
             <span className="hub-logo-box">HUB</span>
           </Link>
         </div>
@@ -23,10 +25,10 @@ export function Navbar() {
           <div className="relative w-full">
             <Input 
               placeholder="SEARCH VIDEOS..." 
-              className="pl-4 w-full bg-zinc-900 border-zinc-800 text-white focus-visible:ring-primary h-11 rounded-l-sm rounded-r-none font-black italic tracking-tighter"
+              className="pl-4 w-full bg-zinc-900 border-zinc-800 text-white focus-visible:ring-primary h-11 rounded-l-sm rounded-r-none font-black italic tracking-tighter border-r-0"
             />
           </div>
-          <Button variant="secondary" className="bg-primary hover:bg-primary/90 text-primary-foreground border-none h-11 px-8 rounded-l-none rounded-r-sm font-black">
+          <Button variant="secondary" className="bg-primary hover:bg-primary/90 text-primary-foreground border-none h-11 px-8 rounded-l-none rounded-sm font-black uppercase italic transition-transform active:scale-95">
             <Search className="h-5 w-5" />
           </Button>
         </div>
@@ -34,11 +36,11 @@ export function Navbar() {
         {/* User Controls */}
         <div className="flex items-center gap-2 sm:gap-4">
           <Link href="/upload">
-            <Button variant="ghost" size="icon" className="rounded-sm text-white hover:text-primary hover:bg-zinc-900">
+            <Button variant="ghost" size="icon" className="rounded-sm text-white hover:text-primary hover:bg-zinc-900 transition-colors">
               <Video className="h-5 w-5" />
             </Button>
           </Link>
-          <Button variant="ghost" size="icon" className="rounded-sm text-white relative hidden sm:flex hover:bg-zinc-900">
+          <Button variant="ghost" size="icon" className="rounded-sm text-white relative hidden sm:flex hover:bg-zinc-900 transition-colors">
             <Bell className="h-5 w-5" />
             <span className="absolute top-2.5 right-2.5 w-2 h-2 bg-primary rounded-full"></span>
           </Button>
