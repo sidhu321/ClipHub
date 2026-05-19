@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "v1",
+      "description": "Tech Review Video",
+      "imageUrl": "https://picsum.photos/seed/v1/1280/720",
+      "imageHint": "technology electronics"
+    },
+    {
+      "id": "v2",
+      "description": "Travel Vlog",
+      "imageUrl": "https://picsum.photos/seed/v2/1280/720",
+      "imageHint": "travel nature"
+    },
+    {
+      "id": "v3",
+      "description": "Cooking Tutorial",
+      "imageUrl": "https://picsum.photos/seed/v3/1280/720",
+      "imageHint": "cooking food"
+    },
+    {
+      "id": "v4",
+      "description": "Fitness Workout",
+      "imageUrl": "https://picsum.photos/seed/v4/1280/720",
+      "imageHint": "fitness gym"
+    },
+    {
+      "id": "v5",
+      "description": "Gaming Stream",
+      "imageUrl": "https://picsum.photos/seed/v5/1280/720",
+      "imageHint": "gaming video"
+    },
+    {
+      "id": "v6",
+      "description": "Music Video",
+      "imageUrl": "https://picsum.photos/seed/v6/1280/720",
+      "imageHint": "music concert"
+    },
+    {
+      "id": "u1",
+      "description": "User Avatar 1",
+      "imageUrl": "https://picsum.photos/seed/u1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "u2",
+      "description": "User Avatar 2",
+      "imageUrl": "https://picsum.photos/seed/u2/100/100",
+      "imageHint": "person portrait"
+    }
+  ]
 }
